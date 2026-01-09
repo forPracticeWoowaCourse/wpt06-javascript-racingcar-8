@@ -9,6 +9,10 @@ class CarRepository {
         this.#cars.push(car);
     }
 
+    tryMoveAll() {
+        this.#cars.forEach(v => v.tryMove());
+    }
+
     findAll() {
         return [...this.#cars];
     }

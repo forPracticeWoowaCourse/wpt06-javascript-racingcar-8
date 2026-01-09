@@ -1,3 +1,5 @@
+import {MissionUtils} from "@woowacourse/mission-utils/src";
+
 class Car {
     #name
     #position
@@ -5,6 +7,10 @@ class Car {
     constructor(name) {
         this.#name = name;
         this.#position = 0;
+    }
+
+    tryMove() {
+        if (MissionUtils.Random.pickNumberInRange(0, 9) >= 4) this.#position++;
     }
 }
 
