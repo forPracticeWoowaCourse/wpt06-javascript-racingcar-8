@@ -12,6 +12,10 @@ class Car {
     tryMove() {
         if (MissionUtils.Random.pickNumberInRange(0, 9) >= 4) this.#position++;
     }
+
+    getPosition() {
+        return this.#position;
+    }
 }
 
 export default Car;
